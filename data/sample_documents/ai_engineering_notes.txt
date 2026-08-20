@@ -1,0 +1,9 @@
+MiniRAG-Engine Sample Document: Semantic Search
+
+Retrieval-augmented generation, often called RAG, grounds an answer in information retrieved from a document collection. A retrieval system first converts source passages into embeddings and stores them in a vector index. At query time, it embeds the question with the same model and returns passages whose vectors are most similar.
+
+Embeddings are compact numerical representations of meaning. They improve document search because a question can match a relevant passage even when the two use different words. For example, a search for "how does the system find related sections" can retrieve a passage about semantic similarity and vector search.
+
+The MiniRAG Engine processes PDF and TXT files locally. It extracts text, splits it into overlapping chunks, creates all-MiniLM-L6-v2 embeddings, and stores the vectors in FAISS. The search index uses cosine similarity, implemented as inner-product search over normalized vectors.
+
+Chunking balances context and precision. Small chunks target a detail precisely, while larger chunks retain surrounding explanation. Overlap prevents an important sentence near a boundary from losing its neighboring context.
