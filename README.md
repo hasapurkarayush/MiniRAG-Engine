@@ -107,3 +107,7 @@ python -m unittest discover -s tests -v
 ```
 
 The suite covers text loading, chunking, embedding normalization, and FAISS retrieval. Embedding and PDF tests use fakes, so they do not download model weights.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
